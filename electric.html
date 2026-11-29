@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>Petrol vs Electric – TrueCost</title>
+ <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <header>
+    <div class="container header-inner">
+    <p class="site-name"><strong>TrueCost</strong></p>
+    <p class="page-links">
+      <a href="index.html#costs">View costs</a>
+      <a href="index.html#own-costs">Estimate your costs</a>
+      <a href="index.html#compare-cars">Compare two cars</a>
+      <a href="index.html#lower-costs">Lower your costs</a>
+      <a href="electric.html" class="active">Petrol vs electric</a>
+    </p>
+
+    <details class="mobile-menu">
+      <summary><strong>TrueCost</strong> <span>☰</span></summary>
+      <a href="index.html#costs">View costs</a>
+      <a href="index.html#own-costs">Estimate your costs</a>
+      <a href="index.html#compare-cars">Compare two cars</a>
+      <a href="index.html#lower-costs">Lower your costs</a>
+      <a href="electric.html" class="active">Petrol vs electric</a>
+    </details>
+    </div>
+  </header>
+
+  <main class="container">
+
+  <section class="hero">
+    <h1>Petrol vs Electric</h1>
+    <p class="intro">Which car is cheaper to own? We compare the yearly costs, the costs over five years, and the pros and cons of each.</p>
+  </section>
+
+  <div class="photo-background">
+  <img class="car-photo" src="img/car.jpg" alt="">
+</div>
+
+ <h2 id="yearly">Costs per Year</h2>
+ <p>Both cars are driven 10,000 km per year. The numbers are examples.</p>
+ <div class="table three-columns even-columns">
+  <div class="row head">
+    <div class="cell">Expense</div>
+    <div class="cell">Petrol car</div>
+    <div class="cell">Electric car</div>
+  </div>
+  <div class="row">
+    <div class="cell">Fuel or electricity</div>
+    <div class="cell">€1,200</div>
+    <div class="cell cheaper">€510</div>
+  </div>
+  <div class="row">
+    <div class="cell">Insurance</div>
+    <div class="cell">€500</div>
+    <div class="cell pricier">€600</div>
+  </div>
+  <div class="row">
+    <div class="cell">Maintenance</div>
+    <div class="cell">€400</div>
+    <div class="cell cheaper">€250</div>
+  </div>
+  <div class="row">
+    <div class="cell">Depreciation</div>
+    <div class="cell">€1,500</div>
+    <div class="cell pricier">€2,000</div>
+  </div>
+  <div class="row sum-row">
+    <div class="cell">Total per year</div>
+    <div class="cell">€3,600</div>
+    <div class="cell cheaper">€3,360</div>
+  </div>
+ </div>
+
+ <h2 id="five-years">Costs Over Five Years</h2>
+ <p>The difference grows every year you own the car.</p>
+ <div class="table three-columns even-columns">
+  <div class="row head">
+    <div class="cell">Years owned</div>
+    <div class="cell">Petrol car</div>
+    <div class="cell">Electric car</div>
+  </div>
+  <div class="row">
+    <div class="cell">1 year</div>
+    <div class="cell">€3,600</div>
+    <div class="cell">€3,360</div>
+  </div>
+  <div class="row">
+    <div class="cell">3 years</div>
+    <div class="cell">€10,800</div>
+    <div class="cell">€10,080</div>
+  </div>
+  <div class="row sum-row">
+    <div class="cell">5 years</div>
+    <div class="cell">€18,000</div>
+    <div class="cell cheaper">€16,800</div>
+  </div>
+ </div>
+
+ <p class="total"><strong>After five years, the electric car saves €1,200.</strong></p>
+
+ <h2 id="formulas">How We Calculated</h2>
+ <p class="formula"><strong>Fuel cost</strong> = (km per year ÷ 100) × liters per 100 km × price per liter.<br>
+ Example: (10,000 ÷ 100) × 6 liters × €2 = €1,200 per year.</p>
+ <p class="formula"><strong>Electricity cost</strong> = (km per year ÷ 100) × kWh per 100 km × price per kWh.<br>
+ Example: (10,000 ÷ 100) × 17 kWh × €0.30 = €510 per year.</p>
+
+ <h2 id="pros-cons">Pros and Cons</h2>
+ <div class="pros-cons">
+  <div class="card">
+    <span class="card-icon">⛽</span>
+    <span class="card-title">Petrol car</span>
+    <ul class="pros">
+      <li>Lower purchase price</li>
+      <li>Refuel in 5 minutes</li>
+      <li>Easy long trips</li>
+    </ul>
+    <ul class="cons">
+      <li>Fuel is expensive</li>
+      <li>More maintenance</li>
+      <li>Exhaust emissions</li>
+    </ul>
+  </div>
+  <div class="card">
+    <span class="card-icon">🔌</span>
+    <span class="card-title">Electric car</span>
+    <ul class="pros">
+      <li>Cheap to charge</li>
+      <li>Less maintenance</li>
+      <li>Quiet and no exhaust</li>
+    </ul>
+    <ul class="cons">
+      <li>Higher purchase price</li>
+      <li>Charging takes longer</li>
+      <li>Loses value faster</li>
+    </ul>
+  </div>
+ </div>
+
+ <h2 id="which">Which One Is Right for You?</h2>
+ <ul class="cards tips">
+  <li class="card">
+    <span class="card-icon">🔌</span>
+    <span class="card-title">Choose electric if…</span>
+    <p>You drive a lot and can charge at home or at work.</p>
+  </li>
+  <li class="card">
+    <span class="card-icon">⛽</span>
+    <span class="card-title">Choose petrol if…</span>
+    <p>You drive little or often make long trips where chargers are rare.</p>
+  </li>
+ </ul>
+
+ <a href="index.html" class="hero-button">← Back to the main page</a>
+
+  </main>
+
+<footer>
+  <div class="container footer-inner">
+    <p class="site-name"><strong>TrueCost</strong><br><span>What a car really costs to own.</span></p>
+    <p class="footer-links">
+      <a href="index.html#costs">View costs</a>
+      <a href="index.html#own-costs">Estimate your costs</a>
+      <a href="index.html#compare-cars">Compare two cars</a>
+      <a href="electric.html">Petrol vs electric</a>
+      <a href="#top">Back to top ↑</a>
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
