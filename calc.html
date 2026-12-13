@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>Посчитать свои - TrueCost</title>
+ <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <header>
+    <div class="container header-inner">
+    <p class="site-name"><strong>TrueCost</strong></p>
+    <p class="page-links">
+      <a href="index.html#costs">Расходы</a>
+      <a href="calc.html" class="active">Посчитать свои</a>
+      <a href="compare.html">Сравнить машины</a>
+      <a href="tips.html">Как сэкономить</a>
+      <a href="electric.html">Бензин или электро</a>
+    </p>
+
+    <details class="mobile-menu">
+      <summary><strong>TrueCost</strong> <span>☰</span></summary>
+      <a href="index.html#costs">Расходы</a>
+      <a href="calc.html" class="active">Посчитать свои</a>
+      <a href="compare.html">Сравнить машины</a>
+      <a href="tips.html">Как сэкономить</a>
+      <a href="electric.html">Бензин или электро</a>
+    </details>
+    </div>
+  </header>
+
+  <main class="container">
+
+  <div class="photo-background">
+    <img class="car-photo" src="img/car.jpg" alt="">
+  </div>
+
+  <div class="calc-page">
+
+    <h1>Посчитайте свои расходы</h1>
+    <p class="intro">Чтобы узнать, сколько на самом деле стоит ваша машина, нужно пройти пять шагов. Понадобится только калькулятор. В каждом шаге есть пример: машина, которая проезжает 12 000 км в год.</p>
+
+    <ol class="steps">
+      <li>
+        <h2>Топливо за год</h2>
+        <p>Узнайте, сколько километров вы проезжаете за год, сколько литров машина тратит на 100 км и сколько стоит литр.</p>
+        <p class="formula">Топливо = (км в год ÷ 100) × литров на 100 км × цена литра</p>
+        <p class="example">Пример: (12 000 ÷ 100) × 7 л × 1,90 € = 1 596 €</p>
+      </li>
+      <li>
+        <h2>Страховка и обслуживание</h2>
+        <p>Цену страховки посмотрите в договоре. Для обслуживания сложите чеки за год: масло, фильтры, шины, мелкий ремонт.</p>
+        <p class="example">Пример: страховка 550 € + обслуживание 450 € = 1 000 €</p>
+      </li>
+      <li>
+        <h2>Потеря стоимости</h2>
+        <p>Подумайте, за сколько вы сможете продать машину через несколько лет. Объявления о продаже таких же машин помогут прикинуть цену.</p>
+        <p class="formula">Потеря за год = (цена покупки − цена продажи) ÷ сколько лет владеете</p>
+        <p class="example">Пример: (15 000 € − 9 000 €) ÷ 4 года = 1 500 €</p>
+      </li>
+      <li>
+        <h2>Парковка, дороги и налог</h2>
+        <p>Добавьте всё, что платите за год: платную парковку, платные дороги и налог на машину.</p>
+        <p class="example">Пример: 300 €</p>
+      </li>
+      <li>
+        <h2>Итог</h2>
+        <p>Сложите числа из шагов 1–4. Чтобы узнать расходы в месяц, разделите сумму на 12. Чтобы узнать цену одного километра, разделите сумму на пробег за год.</p>
+        <p class="example">Пример: 1 596 + 1 000 + 1 500 + 300 = <strong>4 396 € в год</strong>.<br>
+        В месяц: 4 396 ÷ 12 ≈ <strong>366 €</strong>. За километр: 4 396 ÷ 12 000 ≈ <strong>0,37 €</strong>.</p>
+      </li>
+    </ol>
+
+    <div class="blank">
+      <h2>Ваш итог</h2>
+      <p>Можно переписать в тетрадь или заполнить, распечатав страницу.</p>
+      <p>Топливо: <span class="line"></span> €</p>
+      <p>Страховка и обслуживание: <span class="line"></span> €</p>
+      <p>Потеря стоимости: <span class="line"></span> €</p>
+      <p>Парковка, дороги и налог: <span class="line"></span> €</p>
+      <p><strong>Всего в год: <span class="line"></span> €</strong></p>
+      <p>В месяц: <span class="line"></span> € &nbsp; За километр: <span class="line"></span> €</p>
+    </div>
+
+    <p class="note">Если результат вас удивил, загляните на страницу <a href="tips.html">«Как сэкономить»</a>.</p>
+
+  </div>
+
+  </main>
+
+<footer>
+  <div class="container footer-inner">
+    <p class="site-name"><strong>TrueCost</strong><br><span>Сколько на самом деле стоит владеть машиной.</span></p>
+    <p class="footer-links">
+      <a href="index.html#costs">Расходы</a>
+      <a href="calc.html">Посчитать свои</a>
+      <a href="compare.html">Сравнить машины</a>
+      <a href="tips.html">Как сэкономить</a>
+      <a href="electric.html">Бензин или электро</a>
+      <a href="#top">Наверх ↑</a>
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
